@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ElectroKIT - Kits</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+<a href="index.html" class="logo">
+<img src="images/logo.jpg" alt="ElectroKIT">
+</a>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="products.html">Kits</a>
+<a href="service.html">Learning</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">About</a>
+
+</nav>
+
+<div class="cart" onclick="toggleCart()">
+🛒 Cart <span id="cartCount" class="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="page">
+
+<h1>Our DIY Kits</h1>
+
+<div class="card-container">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1528752511608-fbec4b6ea67f?q=80&w=1076&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+<h3>Arduino Starter Kit</h3>
+
+<p>Learn electronics and coding by building fun Arduino projects.</p>
+
+<button onclick="addToCart('Arduino Starter Kit')">Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1706774609219-56c61f8b3c51?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+<h3>Smart Home Kit</h3>
+
+<p>Create your own smart home gadgets with sensors and automation.</p>
+
+<button onclick="addToCart('Smart Home Kit')">Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://media.istockphoto.com/id/1097442646/photo/four-wheels-drive-robotic-car.webp?a=1&b=1&s=612x612&w=0&k=20&c=Y2vVHAV5k8Cc5QBjWYn7MutpvwlZ917mD6N4h40Tx6w=">
+
+<h3>Line Follower Robot Kit</h3>
+
+<p>Build a robot that follows a line using sensors and motor drivers.</p>
+
+<button onclick="addToCart('Line Follower Robot Kit')">Add to Cart</button>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="cart-panel" id="cartPanel">
+
+<div class="cart-header">
+
+<h3>Your Cart</h3>
+
+<button class="close-cart" onclick="toggleCart()">✖</button>
+
+</div>
+
+<ul id="cartItems"></ul>
+
+<div class="cart-footer">
+
+<button onclick="clearCart()" class="clear-cart">Clear Cart</button>
+
+</div>
+
+</div>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-col">
+
+<h3 class="logo">ElectroKIT</h3>
+
+<p>
+ElectroKIT provides DIY electronics kits to help students, makers, and hobbyists build exciting projects and learn electronics hands-on.
+</p>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a>
+<a href="products.html">Kits</a>
+<a href="service.html">Learning</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">About</a>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Learning</h4>
+
+<a href="#">Beginner Electronics</a>
+<a href="#">Arduino Projects</a>
+<a href="#">Robotics Kits</a>
+<a href="#">IoT Projects</a>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Contact</h4>
+
+<p>Email: support@electrokit.com</p>
+<p>Location: Mumbai, India</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>© 2026 ElectroKIT | DIY Electronics for Future Innovators</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
